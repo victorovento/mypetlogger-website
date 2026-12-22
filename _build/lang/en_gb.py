@@ -33,6 +33,7 @@ _DELTAS = [
     ("cell phones", "mobile phones"),
     # Punctuation: en-US uses straight quotes everywhere — leave as is
     # Date format: keep ISO-style "April 20, 2026" → "20 April 2026" in legal pages
+    ("Last updated: December 22, 2026", 'Last updated: 22 December 2026'),
     ("Last updated: April 20, 2026", "Last updated: 20 April 2026"),
     # Footer language link label
 ]

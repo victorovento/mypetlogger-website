@@ -246,6 +246,7 @@ PRIVACY = _LEGAL_COMMON + [
     ("Privacy Policy — MyPetLogger", "Informativa sulla privacy — MyPetLogger"),
     ("MyPetLogger Privacy Policy.", "Informativa sulla privacy di MyPetLogger."),
     ("Privacy Policy", "Informativa sulla privacy"),
+    ("Last updated: December 22, 2026", 'Ultimo aggiornamento: 22 dicembre 2026'),
     ("Last updated: April 20, 2026", "Ultimo aggiornamento: 20 aprile 2026"),
     ("<strong>Short version:</strong> MyPetLogger is a private, on-device pet journal.\n  We don't have accounts, we don't have servers of our own, and we don't collect personal\n  data about you or your pets. Your records live on your iPhone, and optionally sync across\n  your own devices through your own iCloud. Neither we nor any third party can read them.",
      "<strong>Versione breve:</strong> MyPetLogger è un diario privato per animali, sul dispositivo.\n  Non abbiamo account, non abbiamo server nostri, e non raccogliamo dati personali\n  su di te o sui tuoi animali. I tuoi dati vivono sul tuo iPhone, e opzionalmente si sincronizzano tra\n  i tuoi dispositivi tramite il tuo iCloud. Né noi né alcuna terza parte possono leggerli."),

@@ -182,6 +182,7 @@ PRIVACY = _LEGAL_COMMON + [
     ("Privacy Policy — MyPetLogger", "Privacybeleid — MyPetLogger"),
     ("MyPetLogger Privacy Policy.", "Privacybeleid van MyPetLogger."),
     ("Privacy Policy", "Privacybeleid"),
+    ("Last updated: December 22, 2026", 'Laatst bijgewerkt: 22 december 2026'),
     ("Last updated: April 20, 2026", "Laatst bijgewerkt: 20 april 2026"),
     ("1. Who we are", "1. Wie wij zijn"),
     ("2. What data we collect", "2. Welke gegevens we verzamelen"),
